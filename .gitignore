@@ -1,0 +1,6 @@
+build/
+*.xcuserstate
+*.xcodeproj/xcuserdata/
+.DS_Store
+*.swp
+*.swo
